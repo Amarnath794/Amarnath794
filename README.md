@@ -1,6 +1,6 @@
 Hi, I'm Amarnath 👋
 
-Business Intelligence Analyst focused on turning data into strategic decisions.
+Data Analyst focused on turning data into strategic decisions.
 
 🔍 About Me
 
